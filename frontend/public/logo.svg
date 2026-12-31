@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Offprint">
+  <defs>
+    <linearGradient id="navyBase" x1="0.15" y1="0.15" x2="0.85" y2="0.90">
+      <stop offset="0%" stop-color="#1d304b" />
+      <stop offset="55%" stop-color="#142238" />
+      <stop offset="100%" stop-color="#0d1726" />
+    </linearGradient>
+
+    <linearGradient id="navyOuterRibbon" x1="0.2" y1="0.05" x2="0.6" y2="0.95">
+      <stop offset="0%" stop-color="#314766" />
+      <stop offset="55%" stop-color="#1f314b" />
+      <stop offset="100%" stop-color="#152338" />
+    </linearGradient>
+
+    <linearGradient id="navyHighlight" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#6b83a8" stop-opacity="0.55" />
+      <stop offset="55%" stop-color="#3c5375" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#1a2b44" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="orangeBack" x1="0.2" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#fb7c24" />
+      <stop offset="50%" stop-color="#ea580c" />
+      <stop offset="100%" stop-color="#bf3f0a" />
+    </linearGradient>
+
+    <linearGradient id="orangeFront" x1="0.9" y1="0.1" x2="0.2" y2="0.95">
+      <stop offset="0%" stop-color="#ff8e2b" />
+      <stop offset="48%" stop-color="#f96a0f" />
+      <stop offset="100%" stop-color="#d4470d" />
+    </linearGradient>
+
+    <linearGradient id="orangeEdge" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#ffd0a1" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#ff8e2b" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="navyClip">
+      <path d="M 330 194 C 294 140, 248 94, 186 90 C 112 86, 54 156, 54 248 C 54 358, 136 446, 246 446 C 334 446, 410 392, 438 308 C 402 346, 334 360, 262 356 C 198 344, 160 308, 160 258 C 160 198, 204 162, 256 162 C 282 162, 310 174, 330 194 Z" />
+    </clipPath>
+
+    <clipPath id="orangeBackClip">
+      <path d="M 188 72 C 254 58, 332 74, 384 128 C 402 146, 416 168, 424 190 L 382 288 L 274 342 C 322 298, 338 232, 324 186 C 316 128, 264 80, 188 72 Z" />
+    </clipPath>
+  </defs>
+
+  
+  <g clip-path="url(#navyClip)">
+    <rect x="44" y="80" width="406" height="376" fill="url(#navyBase)" />
+
+    
+    <path d="M 186 90 C 112 86, 54 156, 54 248 C 54 358, 136 446, 236 446 C 154 402, 114 330, 114 242 C 114 168, 144 114, 186 90 Z" fill="url(#navyOuterRibbon)" />
+
+    
+    <path d="M 114 242 C 118 176, 174 128, 256 128 C 296 128, 324 154, 336 196 L 336 220 L 114 242 Z" fill="#0b1320" opacity="0.42" />
+
+    
+    <path d="M 150 318 C 194 378, 276 410, 368 380 L 448 310 L 448 456 L 140 456 Z" fill="#0b1320" opacity="0.34" />
+
+    
+    <path d="M 186 90 C 144 114, 114 168, 114 242 C 114 330, 154 402, 236 446" fill="none" stroke="url(#navyHighlight)" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M 236 446 C 288 430, 344 398, 392 346" fill="none" stroke="#3c5375" stroke-width="2" opacity="0.3" stroke-linecap="round" />
+  </g>
+
+  
+  <g clip-path="url(#orangeBackClip)">
+    <rect x="180" y="54" width="250" height="296" fill="url(#orangeBack)" />
+    
+    <path d="M 348 192 C 354 268, 326 318, 268 344" fill="none" stroke="#6c1f06" stroke-width="24" opacity="0.22" />
+    <path d="M 348 192 C 354 268, 326 318, 268 344" fill="none" stroke="#5a1804" stroke-width="10" opacity="0.32" />
+  </g>
+
+  
+  <path d="M 348 192 C 384 180, 428 158, 462 130 C 458 228, 420 350, 268 344 C 326 318, 354 268, 348 192 Z" fill="url(#orangeFront)" />
+  <path d="M 348 192 C 384 180, 428 158, 462 130" fill="none" stroke="url(#orangeEdge)" stroke-width="2.5" stroke-linecap="round" />
+</svg>
